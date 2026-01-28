@@ -1,0 +1,26 @@
+Florentina, Toma, 30, Cazare Brasov 3 zile, 625, Avans 45%, Cash
+Radu, Iacob, 30, Vacanta Grecia insula Creta 7 zile, 2299, Platita Integral, Transfer Bancar
+Vasile, Popa, 59, Sejur 4 zile Bulgaria, 1500, Avans 60%, Transfer Bancar
+Sanda, Mirela, 61, Calatorie prin tara cu trenul 7 zile, 2000, Platita Integral, Bonuri de vacanta
+Rusu, Mihnea, 20, Cazare Bucuresti 2 zile, 354, Platita Integral, Bonuri de vacanta
+Dobre, Ioana, 41, Vizitare manastiri prin tara 2 zile, 300, Platita Integral, Card
+Dumitrescu, Ana, 24, Vacanta SUA 7 zile, 9450, Avans 50%, Transfer Bancar
+Andrei, Matei, 24, Calatorie Egipt cu ghid 4 zile, 2400, Platita Integral, Transfer Bancar
+Sanda, Maria, 21, Vacanta 3 zile Roma, 1000, Avans 50%, Card
+Paul, Stoica, 65, Cazare Baile Felix, 425, Platita Integral, Bonuri de vacanta
+Gigi, Antonel, 42, Sejur 7 zile Grecia, 3500, Platita integral, Card
+Cristina, Sandu, 64, Calatorie prin Europa cu trenul 7 zile + Ghid, 8740, Platita Integral, Cash
+Marius , Costache, 74, Cazare Baile Felix 2 zile + Transport , 500, Platita Integral, Cash
+Teodor, Zincu, 23, Cazare Costinesti 4 zile, 1000, Platita Integral, Card
+Teodor, Camelia, 22, Cazare Costinesti 4 zile, 1000, Platita Integral, 1000
+Dobre, Mihai, 45, Vizitare manastiri prin tara 2 zile, 300, Platita Integral, Transfer Bancar
+Clara, Silvia, 19, Cazare plaja Mamaia 4 zile, 845, Platita Integral, Card
+Nicoleta, Antonela, 53, Cazare Sibiu 3 zile, 550, Platita Integral, Bonuri de vacanta
+Cristina, Emilia, 20, Vacanta Italia Napoli 4 zile, 1399, Avans 64%, Card
+David, Antonio-Mihai, 25, Vacanta Franta Lyon 3 zile, 1400, Avans 25%, Transfer Bancar
+Ionut, Matei, 34, Vacanta All-Inclusive Bulgaria 7 zile, 4200, Avans 80%, Cash
+Cosmin, Matei, 35, Cazare Madrid 10 zile, 3420, Avans 25%, Cash
+Stefanel, Ghindu, 19, Vacanta Mallorca Spania 5 zile, 2000, Avans 35%, Cash
+Vasile, Cosmin, 23, Vacanta Spania Barcelona 7 zile, 2548, Platita integral, Transfer Bancar
+Mihai, Maroni, 24, Vacanta Constanta 14 zile, 5100, Avans 64%, Transfer Bancar
+Carol, Antonia, 64, Calatorie prin tara cu trenul 7 zile, 2000, Avans 20%, Transfer Bancar

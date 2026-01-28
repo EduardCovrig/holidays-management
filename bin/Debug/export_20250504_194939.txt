@@ -1,0 +1,2 @@
+Sanda, Maria, 21, Vacanta 3 zile Roma, 1000, Avans 50%, Card
+Gigi, Antonel, 42, Sejur 7 zile Grecia, 3500, Platita Integral, Card

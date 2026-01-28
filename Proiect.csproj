@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B178C2EB-BCBF-4A32-9FD6-C3D6E65BD292}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Proiect</RootNamespace>
+    <AssemblyName>Proiect</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form-uri\AdaugaTranzactieForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form-uri\AdaugaTranzactieForm.Designer.cs">
+      <DependentUpon>AdaugaTranzactieForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form-uri\Agentie_Turism.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form-uri\Agentie_Turism.Designer.cs">
+      <DependentUpon>Agentie_Turism.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataBase\Database.cs" />
+    <Compile Include="Altele\Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Clase\Serviciu.cs" />
+    <Compile Include="Clase\Tranzactie.cs" />
+    <Compile Include="Clase\Turist.cs" />
+    <Compile Include="Form-uri\UpdateTranzactieForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form-uri\UpdateTranzactieForm.Designer.cs">
+      <DependentUpon>UpdateTranzactieForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form-uri\AdaugaTranzactieForm.resx">
+      <DependentUpon>AdaugaTranzactieForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form-uri\Agentie_Turism.resx">
+      <DependentUpon>Agentie_Turism.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Form-uri\UpdateTranzactieForm.resx">
+      <DependentUpon>UpdateTranzactieForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Altele\App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Imagini\Capri2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Imagini\capri.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
